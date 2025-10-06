@@ -3,7 +3,7 @@
 ## [10/5/2025] - Kickoff
 
 The technical assignment was found online, specifically on YouTube / Telegram.
-I found the original in this group: [Link awaiting author's approval for sharing].
+I found the original in this [group](https://t.me/makebugger/61).
 
 So, where do we begin? While I have extensive experience in Node.js, as well as C, C++, C#, and Java, I don't know all the languages, and many are forgotten due to long periods of non-use.
 
